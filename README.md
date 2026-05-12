@@ -4,7 +4,7 @@
 
 # Vallen Dsouza  
 **Software Engineer | Data & AI Systems Builder**  
-*Turning messy data, vague ideas, and real-world problems into clean, scalable systems.* ⚙️
+*Turning messy data, vague ideas, and real-world problems into clean, scalable systems.*
 
 ---
 
