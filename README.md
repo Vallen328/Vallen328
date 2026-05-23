@@ -26,7 +26,7 @@ I’ve built developer tools, AI-powered platforms, analytics systems for busine
 ## Tech Stack
 
 ### Core Languages
-- **Java** (primary) — DSA, algorithms, problem-solving (480+ LeetCode)
+- **Java** (primary) — DSA, algorithms, problem-solving (700+ LeetCode)
 - **JavaScript / TypeScript** — full-stack development
 - **Python** — data analysis, ML pipelines, backend services
 - **SQL**
